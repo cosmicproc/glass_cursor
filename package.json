@@ -20,7 +20,7 @@
         "@sveltejs/kit": "^2.0.0",
         "@sveltejs/vite-plugin-svelte": "^3.0.0",
         "@tailwindcss/typography": "^0.5.10",
-        "@tiptap/core": "^2.2.4",
+        "@tiptap/core": "^2.27.3",
         "@tiptap/extension-code-block-lowlight": "^2.2.4",
         "@tiptap/extension-link": "^2.2.4",
         "@tiptap/extension-placeholder": "^2.2.4",
